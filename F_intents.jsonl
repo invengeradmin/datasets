@@ -1,0 +1,321 @@
+{"instruction": "Cannot print documents, printer shows error message.","output":"device_support"}
+{"instruction": "Outlook calendar invites not syncing with Teams meetings.","output":"outlook_issue"}
+{"instruction": "Slow boot time on Windows 10 laptop.","output":"performance"}
+{"instruction": "Teams video call audio crackling intermittently.","output":"teams_issue"}
+{"instruction": "VPN connection drops after 10 minutes.","output":"network_issue"}
+{"instruction": "Cannot install NVIDIA driver due to system conflict.","output":"driver_failure"}
+{"instruction": "Windows Defender blocking legitimate software.","output":"security_identity"}
+{"instruction": "Laptop webcam detected but no image appears.","output":"driver_failure"}
+{"instruction": "Corporate WiFi login redirects to expired certificate page.","output":"security_identity"}
+{"instruction": "Outlook stuck on loading screen when sending emails.","output":"outlook_issue"}
+{"instruction": "Windows PC takes too long to start.","output":"windows_issue"}
+{"instruction": "VPN connection drops every few minutes.","output":"network_issue"}
+{"instruction": "Outlook calendar doesn't sync with my phone.","output":"outlook_issue"}
+{"instruction": "Cannot join Microsoft Teams meeting, error code 80004005.","output":"teams_issue"}
+{"instruction": "System performance is very slow when opening large files.","output":"performance"}
+{"instruction": "Missing display driver causing monitor to not turn on.","output":"driver_failure"}
+{"instruction": "Need to check warranty status for my laptop.","output":"device_support"}
+{"instruction": "Unable to authenticate using multi-factor authentication.","output":"security_identity"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Teams meeting audio cuts out.","output":"teams_issue"}
+{"instruction": "Windows update stuck on reboot.","output":"windows_issue"}
+{"instruction": "Slow boot time on corporate laptop.","output":"performance"}
+{"instruction": "Cannot print to network printer.","output":"device_support"}
+{"instruction": "VPN connection drops randomly.","output":"network_issue"}
+{"instruction": "Outlook email sync error with Exchange.","output":"outlook_issue"}
+{"instruction": "Antivirus software blocking legitimate file.","output":"security_identity"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Blue screen error on Windows 10.","output":"windows_issue"}
+{"instruction": "Teams meeting audio cuts out.","output":"teams_issue"}
+{"instruction": "Slow system performance.","output":"performance"}
+{"instruction": "Cannot authenticate with domain.","output":"security_identity"}
+{"instruction": "Projector not detected on Windows.","output":"device_support"}
+{"instruction": "VPN connection drops often.","output":"network_issue"}
+{"instruction": "Outlook profile corruption.","output":"outlook_issue"}
+{"instruction": "My Outlook email is not syncing with my calendar.","output":"outlook_issue"}
+{"instruction": "The Teams meeting audio keeps cutting out during calls.","output":"teams_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Cannot send emails from Outlook.","output":"outlook_issue"}
+{"instruction": "Teams audio not working during calls.","output":"teams_issue"}
+{"instruction": "Slow boot time on Windows PC.","output":"windows_issue"}
+{"instruction": "Network drive mapping error.","output":"network_issue"}
+{"instruction": "Outlook profile corruption.","output":"outlook_issue"}
+{"instruction": "Cannot install Microsoft Teams.","output":"teams_issue"}
+{"instruction": "Device driver conflicts with new hardware.","output":"driver_failure"}
+{"instruction": "Slow system performance after update.","output":"performance"}
+{"instruction": "Need to reset Windows activation.","output":"windows_issue"}
+{"instruction": "VPN connection drops constantly.","output":"network_issue"}
+{"instruction": "Outlook calendar sync issue.","output":"outlook_issue"}
+{"instruction": "Teams screen sharing fails.","output":"teams_issue"}
+{"instruction": "Blue Screen of Death error.","output":"windows_issue"}
+{"instruction": "Cannot connect to corporate Wi-Fi.","output":"network_issue"}
+{"instruction": "Outlook stuck on loading screen.","output":"outlook_issue"}
+{"instruction": "Device not compatible with OS update.","output":"device_support"}
+{"instruction": "Forgot Microsoft 365 login credentials.","output":"security_identity"}
+{"instruction": "Blue Screen of Death appears randomly.","output":"windows_issue"}
+{"instruction": "VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Outlook calendar syncs incorrectly with Teams.","output":"outlook_issue"}
+{"instruction": "Teams screen sharing doesn't work on Windows 10.","output":"teams_issue"}
+{"instruction": "CPU usage spikes to 100% during meetings.","output":"performance"}
+{"instruction": "USB printer not recognized after Windows update.","output":"driver_failure"}
+{"instruction": "Laptop screen flickers when connected to docking station.","output":"device_support"}
+{"instruction": "Unable to join Azure AD-joined domain.","output":"security_identity"}
+{"instruction": "Windows activation error after clean install.","output":"windows_issue"}
+{"instruction": "Corporate firewall blocks Teams file transfers.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Slow loading of Microsoft Teams meetings.","output":"teams_issue"}
+{"instruction": "Windows Update stuck at 100% for hours.","output":"windows_issue"}
+{"instruction": "Cannot join a Teams meeting due to authentication error.","output":"security_identity"}
+{"instruction": "Printer shows error code 0x00000014 (MEMORY_MANAGEMENT).","output":"device_support"}
+{"instruction": "Blue Screen of Death with error UNMOUNTABLE_BOOT_VOLUME.","output":"windows_issue"}
+{"instruction": "Corporate VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Outlook email sync fails with 'Authentication failed' error.","output":"security_identity"}
+{"instruction": "Blue Screen of Death appears randomly.","output":"windows_issue"}
+{"instruction": "VPN connection drops every 10 minutes.","output":"network_issue"}
+{"instruction": "Outlook signature not displaying in emails.","output":"outlook_issue"}
+{"instruction": "Unable to join Microsoft Teams meetings remotely.","output":"teams_issue"}
+{"instruction": "CPU usage consistently above 90% during work hours.","output":"performance"}
+{"instruction": "USB mouse not recognized after Windows update.","output":"driver_failure"}
+{"instruction": "Need recommendation for a laptop with 5-year warranty.","output":"device_support"}
+{"instruction": "Unable to authenticate with company VPN using Windows Hello.","output":"security_identity"}
+{"instruction": "Excel file opens but crashes immediately with corrupted data.","output":"performance"}
+{"instruction": "Network adapter driver installation fails with error code 0x80070002.","output":"driver_failure"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Cannot send emails from Outlook.","output":"outlook_issue"}
+{"instruction": "Teams meeting audio cuts out.","output":"teams_issue"}
+{"instruction": "Slow computer boot time.","output":"performance"}
+{"instruction": "Outlook profile corruption error.","output":"outlook_issue"}
+{"instruction": "VPN connection drops constantly.","output":"network_issue"}
+{"instruction": "Cannot install Windows update.","output":"windows_issue"}
+{"instruction": "Device driver not recognized.","output":"driver_failure"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Windows update stuck on downloading.", "output":"windows_issue"}
+{"instruction": "Network adapter driver causing blue screen.", "output":"driver_failure"}
+{"instruction": "Teams meeting audio not working on all devices.", "output":"teams_issue"}
+{"instruction": "VPN connection drops during work hours.", "output":"network_issue"}
+{"instruction": "Outlook email stuck in sending queue.", "output":"outlook_issue"}
+{"instruction": "Slow boot time on corporate laptops.", "output":"performance"}
+{"instruction": "Need to reset Windows admin password.", "output":"security_identity"}
+{"instruction": "Unsupported USB device not recognized.", "output":"device_support"}
+{"instruction": "Cannot open files in File Explorer.","output":"windows_issue"}
+{"instruction": "Outlook calendar won't sync with my phone.","output":"outlook_issue"}
+{"instruction": "VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Teams video call audio cuts out frequently.","output":"teams_issue"}
+{"instruction": "System running slowly, especially web browsers.","output":"performance"}
+{"instruction": "Blue Screen of Death after updating graphics driver.","output":"driver_failure"}
+{"instruction": "New monitor not recognized by Windows 10.","output":"device_support"}
+{"instruction": "Unable to join company network using multi-factor authentication.","output":"security_identity"}
+{"instruction": "Cannot install the latest Windows update due to error 0x80070005.","output":"windows_issue"}
+{"instruction": "Received suspicious email asking for login credentials.","output":"security_identity"}
+{"instruction": "Fax not sending from Outlook due to driver error.","output":"driver_failure"}
+{"instruction": "Corporate WiFi only works sporadically.","output":"network_issue"}
+{"instruction": "Teams screen sharing works in meeting but not in chat.","output":"teams_issue"}
+{"instruction": "Laptop battery drains extremely fast even when idle.","output":"performance"}
+{"instruction": "Error message when trying to install printer driver for new scanner.","output":"device_support"}
+{"instruction": "Forgot Microsoft account password for Office suite.","output":"security_identity"}
+{"instruction": "Outlook stuck on loading screen after Exchange migration.","output":"outlook_issue"}
+{"instruction": "Cannot play HD videos smoothly on my Dell XPS.","output":"performance"}
+{"instruction": "Windows activation error after clean install.","output":"windows_issue"}
+{"instruction": "Windows update installation fails.","output":"windows_issue"}
+{"instruction": "Network drive mapping error.","output":"network_issue"}
+{"instruction": "Outlook calendar sync fails with Exchange.","output":"outlook_issue"}
+{"instruction": "Teams screen sharing error during meeting.","output":"teams_issue"}
+{"instruction": "System performance degradation with high CPU usage.","output":"performance"}
+{"instruction": "Missing graphics card driver causing display issues.","output":"driver_failure"}
+{"instruction": "Laptop webcam not detected after OS update.","output":"driver_failure"}
+{"instruction": "Printer connectivity issue with wireless network.","output":"device_support"}
+{"instruction": "VPN connection drops frequently.","output":"network_issue"}
+{"instruction": "Unable to authenticate with Azure Active Directory.","output":"security_identity"}
+{"instruction": "Windows update fails with error code.","output":"windows_issue"}
+{"instruction": "VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Outlook email not syncing with server.","output":"outlook_issue"}
+{"instruction": "Teams meeting audio crackles during calls.","output":"teams_issue"}
+{"instruction": "System performance slows when opening large files.","output":"performance"}
+{"instruction": "Bluetooth mouse driver not detected after update.","output":"driver_failure"}
+{"instruction": "Laptop webcam not working with built-in software.","output":"device_support"}
+{"instruction": "Unable to authenticate with corporate network using smart card.","output":"security_identity"}
+{"instruction": "Windows firewall blocks access to internal server.","output":"windows_issue"}
+{"instruction": "Network IP conflict detected on shared printer.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Teams meeting audio cuts out.","output":"teams_issue"}
+{"instruction": "Windows update stuck at 98%.","output":"windows_issue"}
+{"instruction": "Slow boot-up time.","output":"performance"}
+{"instruction": "VPN connection drops every 10 minutes.","output":"network_issue"}
+{"instruction": "Cannot send emails with attachments.","output":"outlook_issue"}
+{"instruction": "Blue Screen of Death error.","output":"windows_issue"}
+{"instruction": "Monitor resolution not detected.","output":"driver_failure"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Teams won't join meetings due to expired licenses.","output":"teams_issue"}
+{"instruction": "Laptop won't boot past the manufacturer logo.","output":"device_support"}
+{"instruction": "VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Windows update stuck at installing security patches.","output":"windows_issue"}
+{"instruction": "Bluetooth mouse disconnected randomly.","output":"driver_failure"}
+{"instruction": "Unable to authenticate with corporate network.","output":"security_identity"}
+{"instruction": "Excel file won't open showing #NAME? errors.","output":"performance"}
+{"instruction": "Antivirus software quarantined system files.","output":"security_identity"}
+{"instruction": "Project laptop model XYZ not compatible with latest OS update.","output":"device_support"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Cannot join Teams meetings due to authentication error.","output":"teams_issue"}
+{"instruction": "Windows update stuck at 98% repeatedly.","output":"windows_issue"}
+{"instruction": "Email delays noticed during peak hours.","output":"network_issue"}
+{"instruction": "Outlook profile corruption causing login issues.","output":"outlook_issue"}
+{"instruction": "Teams screen sharing fails with graphic card error.","output":"driver_failure"}
+{"instruction": "Slow boot time after installing new software.","output":"performance"}
+{"instruction": "Unable to authenticate to domain via smart card.","output":"security_identity"}
+{"instruction": "Printer driver not compatible with Windows 11 update.","output":"driver_failure"}
+{"instruction": "VPN connection drops after entering credentials.","output":"security_identity"}
+{"instruction": "Outlook PST file won't open showing file corruption.","output":"outlook_issue"}
+{"instruction": "Laptop overheating causing system slowdown.","output":"performance"}
+{"instruction": "Cannot connect to internal network shares.","output":"network_issue"}
+{"instruction": "Teams call audio drops during presentations.","output":"network_issue"}
+{"instruction": "Device activation error after Windows reinstallation.","output":"windows_issue"}
+{"instruction": "Smart card reader not recognized by Windows login.","output":"device_support"}
+{"instruction": "Outlook calendar invites not syncing across devices.","output":"outlook_issue"}
+{"instruction": "Teams meeting screen share fails with driver error.","output":"driver_failure"}
+{"instruction": "Domain login prompt appears even after successful authentication.","output":"security_identity"}
+{"instruction": "Network IP conflict detected on multiple devices.","output":"network_issue"}
+{"instruction": "Outlook email sending fails with certificate error.","output":"security_identity"}
+{"instruction": "USB device not detected after installing new drivers.","output":"device_support"}
+{"instruction": "Windows Defender blocking legitimate software.","output":"security_identity"}
+{"instruction": "Teams meeting scheduled with incorrect time zone.","output":"outlook_issue"}
+{"instruction": "Laptop webcam driver conflicts with third-party camera app.","output":"driver_failure"}
+{"instruction": "VPN tunnel drops intermittently during large file transfers.","output":"network_issue"}
+{"instruction": "Outlook profile sync fails with Active Directory error.","output":"security_identity"}
+{"instruction": "Device driver rollback required after system crash.","output":"driver_failure"}
+{"instruction": "Windows event logs show high CPU usage from unknown process.","output":"performance"}
+{"instruction": "Smart card credentials not accepted at domain login.","output":"security_identity"}
+{"instruction": "Slow boot time on Windows PC.","output":"windows_issue"}
+{"instruction": "Internet connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Outlook calendar invites not syncing across devices.","output":"outlook_issue"}
+{"instruction": "Teams video not displaying during meetings.","output":"teams_issue"}
+{"instruction": "High CPU usage even when idle.","output":"performance"}
+{"instruction": "Printer not recognized by Windows.","output":"driver_failure"}
+{"instruction": "How to enable Bluetooth on this laptop?","output":"device_support"}
+{"instruction": "Forgot Microsoft 365 password.","output":"security_identity"}
+{"instruction": "Blue Screen of Death (BSOD) error.","output":"windows_issue"}
+{"instruction": "VPN connection drops frequently.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Unable to join Microsoft Teams meetings.","output":"teams_issue"}
+{"instruction": "Windows update fails to install.","output":"windows_issue"}
+{"instruction": "Network drive mapping error.","output":"network_issue"}
+{"instruction": "Teams app crashes during calls.","output":"teams_issue"}
+{"instruction": "Outlook email sync problem with Exchange.","output":"outlook_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Windows update stuck at 100%.","output":"windows_issue"}
+{"instruction": "Team meetings disconnect every 5 minutes.","output":"teams_issue"}
+{"instruction": "VPN connection drops frequently.","output":"security_identity"}
+{"instruction": "Laptop screen flickers intermittently.","output":"device_support"}
+{"instruction": "Antivirus software blocks all emails.","output":"security_identity"}
+{"instruction": "Bluetooth mouse disconnected unexpectedly.","output":"device_support"}
+{"instruction": "Excel crashes when opening large files.","output":"performance"}
+{"instruction": "Cannot join Microsoft Teams meetings.","output":"teams_issue"}
+{"instruction": "Network drive not showing up in File Explorer.","output":"network_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Cannot send emails from Outlook.","output":"outlook_issue"}
+{"instruction": "Teams meeting audio not working.","output":"teams_issue"}
+{"instruction": "Slow computer performance.","output":"performance"}
+{"instruction": "Windows update installation failure.","output":"windows_issue"}
+{"instruction": "Need to install printer driver.","output":"device_support"}
+{"instruction": "VPN connection drops often.","output":"network_issue"}
+{"instruction": "Forgot Microsoft account password.","output":"security_identity"}
+{"instruction": "Cannot connect to the company VPN.","output":"network_issue"}
+{"instruction": "Outlook error 0x80070005 when sending emails.","output":"outlook_issue"}
+{"instruction": "Teams meeting keeps disconnecting after 10 minutes.","output":"teams_issue"}
+{"instruction": "Blue Screen of Death appears randomly.","output":"windows_issue"}
+{"instruction": "Laptop won't boot past the manufacturer logo screen.","output":"windows_issue"}
+{"instruction": "Wireless mouse disconnected even though batteries are new.","output":"driver_failure"}
+{"instruction": "Slow boot time on Windows 10 after installing new software.","output":"performance"}
+{"instruction": "Need to check if our company supports Windows 11 laptops.","output":"device_support"}
+{"instruction": "Unable to authenticate with multi-factor authentication (MFA).","output":"security_identity"}
+{"instruction": "Printer shows as connected but doesn't print colored pages.","output":"driver_failure"}
+{"instruction": "Cannot access shared network drive.","output":"network_issue"}
+{"instruction": "Teams meeting audio cuts out frequently.","output":"teams_issue"}
+{"instruction": "Outlook email not syncing with server.","output":"outlook_issue"}
+{"instruction": "Windows update stuck at 98% repeatedly.","output":"windows_issue"}
+{"instruction": "Laptop screen flickers randomly during use.","output":"device_support"}
+{"instruction": "VPN connection drops every 15 minutes.","output":"network_issue"}
+{"instruction": "Antivirus software flags unknown threat on system.","output":"security_identity"}
+{"instruction": "Mouse scrolling stops working suddenly.","output":"driver_failure"}
+{"instruction": "Cannot join corporate Wi-Fi on personal laptop.","output":"network_issue"}
+{"instruction": "Microsoft Teams won't start due to activation error.","output":"teams_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Teams meeting audio not working.","output":"teams_issue"}
+{"instruction": "Slow system performance.","output":"performance"}
+{"instruction": "Device driver installation error.","output":"driver_failure"}
+{"instruction": "Need help with new hardware.","output":"device_support"}
+{"instruction": "VPN connection authentication failed.","output":"security_identity"}
+{"instruction": "Windows update fails to install.","output":"windows_issue"}
+{"instruction": "Outlook keeps asking for password.","output":"outlook_issue"}
+{"instruction": "Teams meeting audio not working.","output":"teams_issue"}
+{"instruction": "Network connection drops frequently.","output":"network_issue"}
+{"instruction": "Laptop runs very slowly.","output":"performance"}
+{"instruction": "Printer driver not detected.","output":"driver_failure"}
+{"instruction": "USB device not recognized.","output":"device_support"}
+{"instruction": "VPN connection timed out.","output":"network_issue"}
+{"instruction": "Outlook email sync error.","output":"outlook_issue"}
+{"instruction": "Cannot join Teams meeting remotely.","output":"teams_issue"}
+{"instruction": "Outlook keeps asking for a password.","output":"outlook_issue"}
+{"instruction": "Laptop camera not detected.","output":"driver_failure"}
+{"instruction": "Wi-Fi disconnects frequently.","output":"network_issue"}
+{"instruction": "Cannot join Teams meeting remotely.","output":"teams_issue"}
+{"instruction": "Slow system performance with high CPU usage.","output":"performance"}
+{"instruction": "Missing printer driver after update.","output":"driver_failure"}
+{"instruction": "Windows activation error on new PC.","output":"windows_issue"}
+{"instruction": "VPN connection drops every 5 minutes.","output":"network_issue"}
+{"instruction": "Outlook profile corruption error.","output":"outlook_issue"}
+{"instruction": "Need to reset MFA for corporate account.","output":"security_identity"}
+{"instruction": "Unable to connect to Wi-Fi network after Windows update.","output":"windows_issue"}
+{"instruction": "Outlook hangs when sending emails to external addresses.","output":"outlook_issue"}
+{"instruction": "Team meeting audio cuts out during calls in Teams.","output":"teams_issue"}
+{"instruction": "Network drive inaccessible with \"Access Denied\" error.","output":"network_issue"}
+{"instruction": "Outlook calendar shows incorrect time zone for all events.","output":"outlook_issue"}
+{"instruction": "Laptop screen flickers intermittently after installing new drivers.","output":"driver_failure"}
+{"instruction": "Unable to join company network using VPN on personal device.","output":"network_issue"}
+{"instruction": "Windows Update fails to install critical security patches.","output":"windows_issue"}
+{"instruction": "Computer takes too long to respond.","output":"performance"}
+{"instruction": "Blue Screen error on startup.","output":"windows_issue"}
+{"instruction": "USB device not recognized.","output":"device_support"}
+{"instruction": "Printer not connecting to network.","output":"device_support"}
+{"instruction": "VPN connection denied.","output":"security_identity"}
+{"instruction": "MFA authentication failure.","output":"security_identity"}
+{"instruction": "Application crashes due to high CPU usage.","output":"performance"}
+{"instruction": "Slow boot time.","output":"windows_issue"}
+{"instruction": "Windows update keeps failing to install.","output":"windows_issue"}
+{"instruction": "Network drive is not mapping properly.","output":"network_issue"}
+{"instruction": "Outlook cannot send meeting invites.","output":"outlook_issue"}
+{"instruction": "Teams screen sharing stops working randomly.","output":"teams_issue"}
+{"instruction": "Computer is very slow to open applications.","output":"performance"}
+{"instruction": "Printer driver not working with new OS version.","output":"driver_failure"}
+{"instruction": "Laptop screen flickering, possible hardware issue.","output":"device_support"}
+{"instruction": "Unable to log into the corporate network using VPN.","output":"security_identity"}
+{"instruction": "Windows Defender blocking legitimate software.","output":"security_identity"}
+{"instruction": "USB webcam not recognized by Windows 10.","output":"device_support"}
